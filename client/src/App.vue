@@ -3,9 +3,9 @@
     <div :inert="overlayOpen">
       <header class="navbar">
         <div class="nav-content">
-          <a class="brand" :href="DEMO_MODE ? './' : '#workspace'" aria-label="DOVideo 首页"
-            ><img width="36" height="36" src="/dovideo.svg" alt="" /><strong>DOVideo</strong
-            ><span>AI</span></a
+          <a class="brand" :href="DEMO_MODE ? './' : '#workspace'" aria-label="LongTake 首页"
+            ><img width="36" height="36" src="/longtake.svg" alt="" /><strong>LongTake</strong
+            ><span>长镜</span></a
           >
           <div class="nav-controls">
             <span

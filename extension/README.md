@@ -1,6 +1,6 @@
-# DoVideoAI Chrome 扩展（骨架版）
+# LongTake Chrome 扩展（骨架版）
 
-把浏览器里的视频页一键提交给 DoVideoAI Video Agent 分析，在侧边栏看进度与结论。后端能力全部复用现有 Spring Boot 服务，扩展只是瘦客户端。
+把浏览器里的视频页一键提交给 LongTake 长视频 Agent 分析，在侧边栏看进度与结论。后端能力全部复用现有 Spring Boot 服务，扩展只是瘦客户端。
 
 ## 功能范围
 
@@ -19,7 +19,7 @@
 1. 使用 Chrome 114 或更高版本，打开 `chrome://extensions`，右上角开启「开发者模式」
 2. 点「加载已解压的扩展程序」，选择本 `extension/` 目录
 3. 确保后端已启动（`./scripts/dev-up.sh` 后 `server/` 里 `./mvnw spring-boot:run`，健康检查 `curl http://localhost:9090/health`）
-4. 在 B 站/YouTube 视频页点工具栏里的 DoVideoAI 图标，侧边栏会自动预填链接
+4. 在 B 站/YouTube 视频页点工具栏里的 LongTake 图标，侧边栏会自动预填链接
 
 ## 配置
 

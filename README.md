@@ -1,16 +1,15 @@
 <p align="center">
-  <img src="client/public/dovideo.svg" width="96" height="96" alt="DOVideo-AI">
+  <img src="client/public/longtake.svg" width="96" height="96" alt="LongTake">
 </p>
 
-<h1 align="center">DOVideo-AI</h1>
+<h1 align="center">长镜 LongTake</h1>
 
 <p align="center">
-  <strong>面向长视频内容理解的 Video Agent</strong><br>
+  <strong>面向长视频内容理解的证据驱动 Video Agent</strong><br>
   上传视频，提出分析目标，获得带时间戳证据的结构化结论，并围绕同一视频继续追问。
 </p>
 
 <p align="center">
-  <a href="https://github.com/Xiaoc7r/DOVideo-AI/stargazers"><img src="https://img.shields.io/github/stars/Xiaoc7r/DOVideo-AI?style=flat-square" alt="GitHub Stars"></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-22c55e?style=flat-square" alt="MIT License"></a>
   <img src="https://img.shields.io/badge/Java-21-E76F00?style=flat-square" alt="Java 21">
   <img src="https://img.shields.io/badge/Spring%20Boot-3.5.9-6DB33F?style=flat-square" alt="Spring Boot 3.5.9">
@@ -24,7 +23,7 @@
   <a href="#系统流程">系统流程</a> ·
   <a href="#本地运行">本地运行</a> ·
   <a href="./docs/infistar.md">Infistar 接入</a> ·
-  <a href="#赞助">赞助</a>
+  <a href="#项目来源与致谢">项目来源</a>
 </p>
 
 ---
@@ -97,7 +96,7 @@
 
 ## 核心功能
 
-长视频处理天然是**长耗时、高资源消耗、外部调用成本敏感**的场景。DoVideoAI 的设计都围绕这一背景展开，可以概括为四层能力。
+长视频处理天然是**长耗时、高资源消耗、外部调用成本敏感**的场景。LongTake 的设计都围绕这一背景展开，可以概括为四层能力。
 
 ### 🎬 可靠的视频任务链路
 
@@ -302,7 +301,7 @@ docker compose --env-file .env --profile vector down
 ## 目录结构
 
 ```text
-DoVideoAI
+LongTake
 ├── client/              # Vue 3 工作台
 ├── server/              # Spring Boot API 与 Video Agent
 ├── extension/           # Chrome 侧栏扩展与回归测试
@@ -323,31 +322,18 @@ Java 使用 Google Java Format，网页与扩展使用 Prettier，CI 检查格�
 
 ---
 
-## 赞助
+## 项目来源与致谢
 
-<p align="center">
-  <a href="https://mozhenzhen.com/go/dovideo-ai">
-    <img src="docs/images/mozhenzhen-dovideo-ai.png" width="48%" alt="DOVideo-AI × 模真真">
-  </a>
-  <a href="https://www.infistar.cc/register?aff=NQ47XGQE&amp;ref_source=link">
-    <img src="docs/images/infistar-dovideo-ai.png" width="48%" alt="DOVideo-AI × Infistar 无限星河AI">
-  </a>
-</p>
+- 本仓库派生自开源项目 **DOVideo-AI**（原作者：Xiaoc7r / Majst，MIT License）：<https://github.com/Xiaoc7r/DOVideo-AI>
+- 原始架构设计、代码与 `docs/` 下的设计评审 / 面试文档版权归原作者所有；`LICENSE` 保持原样。
+- 本仓库为个人学习与二次开发版本：将项目更名为 **LongTake（长镜）**，重新设计了 Logo，并完成了本地部署、验证与学习文档整理。
 
-- **[模真真](https://mozhenzhen.com/go/dovideo-ai)** · 对比 AI 模型与 API 价格，查看渠道口碑、模型实测和免费额度。
-- **[Infistar 无限星河 AI](https://www.infistar.cc/register?aff=NQ47XGQE&ref_source=link)** · 用一个 API Key 接入多种推理和向量模型。[接入指南](docs/infistar.md)
+## 相对上游的改动
 
----
-
-## Star History
-
-<a href="https://www.star-history.com/?repos=Xiaoc7r%2FDOVideo-AI&type=date&legend=top-left">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Xiaoc7r/DOVideo-AI&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Xiaoc7r/DOVideo-AI&type=date&legend=top-left" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Xiaoc7r/DOVideo-AI&type=date&legend=top-left" />
- </picture>
-</a>
+- 品牌：README、前端页面与 Chrome 扩展更名为 LongTake，新增 Logo `client/public/longtake.svg`
+- 本地部署：补齐 Windows 下的 JDK 21、FFmpeg、Tesseract（含 `chi_sim` 中文包）与 `.env` 配置流程，见 `docs/local-setup-windows.md`
+- 学习资料：新增 `docs/one-day-study-plan.md`（面试导向的一天速成路线与旧口径勘误）
+- 说明：Redis 键前缀、数据库用户、Docker 容器名、Prometheus 指标等内部标识仍保留 `dovideo`，避免破坏已有部署与数据；仅用户可见品牌做了更名
 
 ## License
 

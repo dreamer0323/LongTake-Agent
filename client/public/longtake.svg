@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 104 104" fill="none">
+  <title>LongTake</title>
+  <rect x="2" y="2" width="100" height="100" rx="25" fill="#c5f946"/>
+  <circle cx="52" cy="44" r="21" stroke="#10140e" stroke-width="8"/>
+  <path d="M46 34v20l18-10z" fill="#10140e"/>
+  <path d="M22 82h60" stroke="#10140e" stroke-width="6" stroke-linecap="round"/>
+  <path d="M34 78v8M52 78v8M70 78v8" stroke="#10140e" stroke-width="4" stroke-linecap="round"/>
+</svg>
